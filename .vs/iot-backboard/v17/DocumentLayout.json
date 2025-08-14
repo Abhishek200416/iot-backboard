@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceDetail.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\DeviceDetail.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\InteractiveGraph.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\InteractiveGraph.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Graph.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\Graph.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\Dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceForm.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\DeviceForm.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\deviceController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\controllers\\deviceController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\controlController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\controllers\\controlController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\dataController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\controllers\\dataController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceList.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\DeviceList.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\routes\\devices.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\routes\\devices.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\socket.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\services\\socket.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\App.js",
+              "RelativeDocumentMoniker": "frontend\\src\\App.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\App.js",
+              "RelativeToolTip": "frontend\\src\\App.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T13:04:14.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InteractiveGraph.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\InteractiveGraph.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\InteractiveGraph.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\InteractiveGraph.js",
+              "RelativeToolTip": "frontend\\src\\components\\InteractiveGraph.js",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:57:03.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeviceDetail.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceDetail.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\DeviceDetail.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceDetail.js",
+              "RelativeToolTip": "frontend\\src\\components\\DeviceDetail.js",
+              "ViewState": "AgIAAIECAAAAAAAAAAAwwK8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:24:32.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Graph.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Graph.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\Graph.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Graph.js",
+              "RelativeToolTip": "frontend\\src\\components\\Graph.js",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:03:15.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "api.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\api.js",
+              "RelativeDocumentMoniker": "frontend\\src\\services\\api.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\api.js",
+              "RelativeToolTip": "frontend\\src\\services\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:50:31.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "controlController.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\controlController.js",
+              "RelativeDocumentMoniker": "backend\\controllers\\controlController.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\controlController.js",
+              "RelativeToolTip": "backend\\controllers\\controlController.js",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:33:23.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "deviceController.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\deviceController.js",
+              "RelativeDocumentMoniker": "backend\\controllers\\deviceController.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\deviceController.js",
+              "RelativeToolTip": "backend\\controllers\\deviceController.js",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:33:08.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeviceForm.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceForm.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\DeviceForm.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceForm.js",
+              "RelativeToolTip": "frontend\\src\\components\\DeviceForm.js",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:24:43.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\index.js",
+              "RelativeDocumentMoniker": "frontend\\src\\index.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\index.js",
+              "RelativeToolTip": "frontend\\src\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:25:00.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dataController.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\dataController.js",
+              "RelativeDocumentMoniker": "backend\\controllers\\dataController.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\controllers\\dataController.js",
+              "RelativeToolTip": "backend\\controllers\\dataController.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:53:20.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Dashboard.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\Dashboard.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\Dashboard.js",
+              "RelativeToolTip": "frontend\\src\\components\\Dashboard.js",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:24:24.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "devices.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\routes\\devices.js",
+              "RelativeDocumentMoniker": "backend\\routes\\devices.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\backend\\routes\\devices.js",
+              "RelativeToolTip": "backend\\routes\\devices.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T12:50:02.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeviceList.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceList.js",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\DeviceList.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\components\\DeviceList.js",
+              "RelativeToolTip": "frontend\\src\\components\\DeviceList.js",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:24:07.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "socket.js",
+              "DocumentMoniker": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\socket.js",
+              "RelativeDocumentMoniker": "frontend\\src\\services\\socket.js",
+              "ToolTip": "C:\\Users\\abhis\\Downloads\\clint6\\iot-backboard\\frontend\\src\\services\\socket.js",
+              "RelativeToolTip": "frontend\\src\\services\\socket.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-02T11:41:23.844Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
